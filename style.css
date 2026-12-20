@@ -1,0 +1,11 @@
+  body{margin:0;background:#111014;color:#F4F0E9;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+  main{max-width:720px;margin:0 auto;padding:48px 24px}
+  header{display:flex;align-items:center;gap:20px}
+  header img{width:96px;height:96px;border-radius:50%;border:3px solid #FFD400}
+  h1{margin:0;font-size:2rem;color:#FFD400}
+  .tag{margin:4px 0 0;color:#cfc8d8;font-style:italic}
+  h2{color:#FFD400;margin-top:40px;font-size:1.25rem}
+  ol li,ul li{margin:6px 0}
+  .card{background:#1c1a22;border-left:4px solid #8128D9;padding:16px 20px;border-radius:8px;margin-top:16px}
+  a{color:#FFD400}
+  footer{margin-top:48px;font-size:.85rem;color:#9a93a6}
